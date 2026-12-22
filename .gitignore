@@ -1,0 +1,6 @@
+
+*.db
+users.txt
+*.env
+__pycache__/
+__MACOSX/
